@@ -1,0 +1,56 @@
+FoamFile
+{
+    format      ascii;
+    class       volScalarField;
+    location    "0";
+    object      alpha.water;
+}
+
+dimensions      [0 0 0 0 0 0 0];
+
+internalField   uniform 0;
+
+boundaryField
+{
+    bottom
+    {
+        type alphaContactAngle;
+
+        contactAngleProperties
+        {
+            air
+            {
+                theta0 90;      // Wasser–Luft
+            }
+
+        }
+
+        value $internalField;
+    }
+
+    top
+    {
+        type zeroGradient;
+    }
+
+    left
+    {
+        type zeroGradient;
+    }
+
+    right
+    {
+        type zeroGradient;
+    }
+
+    front
+    {
+        type empty;
+    }
+
+    back
+    {
+        type empty;
+    }
+}
+

@@ -1,0 +1,19 @@
+# OpenFOAM result directories
+[1-9]*/
+[1-9][0-9]*/
+[1-9][0-9][0-9]*/
+
+processor*/
+postProcessing/
+log.*
+*.foam
+
+# Build artifacts (solver)
+Make/linux*/
+*.o
+*.dep
+
+# Editor / OS
+*~
+*.swp
+.DS_Store

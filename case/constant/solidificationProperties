@@ -1,0 +1,19 @@
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       dictionary;
+    object      solidificationProperties;
+}
+
+Tsolid      273.00;
+Tliquid     273.65;   // schmale Mushy-Zone, aber nicht 0!
+
+kSolid      2.2;      // Eis
+kLiquid     0.6;      // Wasser
+
+cp          4180;     // Wasser [J/(kg K)]
+
+latentHeat  3.34e5;  // Wasser [J/kg]
+
+

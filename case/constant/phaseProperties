@@ -1,0 +1,26 @@
+FoamFile
+{
+    format      ascii;
+    class       dictionary;
+    location    "constant";
+    object      phaseProperties;
+}
+
+phases (water air);
+
+sigmas
+(
+    (air water) 0.07
+);
+
+water
+{
+    cAlpha         0.2;    
+    residualAlpha  1e-6;    
+}
+
+air
+{
+    cAlpha         0.2;
+    residualAlpha  1e-6;
+}
